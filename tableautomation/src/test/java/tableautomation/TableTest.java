@@ -166,7 +166,7 @@ public class TableTest {
 	
 	@Test
 	public void resetButton() {
-		
+		//6
 		driver = new ChromeDriver();
 		driver.get(url);
 		driver.manage().window().maximize();
